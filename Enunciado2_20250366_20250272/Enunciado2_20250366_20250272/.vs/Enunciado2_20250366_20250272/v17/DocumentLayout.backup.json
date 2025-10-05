@@ -1,0 +1,259 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA1090C-9A20-422B-A6F8-E4BEBAA4E1D3}|Vistas\u002B\\Vistas.csproj|c:\\users\\usuario\\desktop\\enunciado2_20250366_20250272\\enunciado2_20250366_20250272\\enunciado2_20250366_20250272\\vistas\u002B\\formularios\\frmestudiantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9CA1090C-9A20-422B-A6F8-E4BEBAA4E1D3}|Vistas\u002B\\Vistas.csproj|solutionrelative:vistas\u002B\\formularios\\frmestudiantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA1090C-9A20-422B-A6F8-E4BEBAA4E1D3}|Vistas\u002B\\Vistas.csproj|c:\\users\\usuario\\desktop\\enunciado2_20250366_20250272\\enunciado2_20250366_20250272\\enunciado2_20250366_20250272\\vistas\u002B\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CA1090C-9A20-422B-A6F8-E4BEBAA4E1D3}|Vistas\u002B\\Vistas.csproj|solutionrelative:vistas\u002B\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA1090C-9A20-422B-A6F8-E4BEBAA4E1D3}|Vistas\u002B\\Vistas.csproj|c:\\users\\usuario\\desktop\\enunciado2_20250366_20250272\\enunciado2_20250366_20250272\\enunciado2_20250366_20250272\\vistas\u002B\\formularios\\frminicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9CA1090C-9A20-422B-A6F8-E4BEBAA4E1D3}|Vistas\u002B\\Vistas.csproj|solutionrelative:vistas\u002B\\formularios\\frminicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA1090C-9A20-422B-A6F8-E4BEBAA4E1D3}|Vistas\u002B\\Vistas.csproj|c:\\users\\usuario\\desktop\\enunciado2_20250366_20250272\\enunciado2_20250366_20250272\\enunciado2_20250366_20250272\\vistas\u002B\\formularios\\frmnotas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9CA1090C-9A20-422B-A6F8-E4BEBAA4E1D3}|Vistas\u002B\\Vistas.csproj|solutionrelative:vistas\u002B\\formularios\\frmnotas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA1090C-9A20-422B-A6F8-E4BEBAA4E1D3}|Vistas\u002B\\Vistas.csproj|c:\\users\\usuario\\desktop\\enunciado2_20250366_20250272\\enunciado2_20250366_20250272\\enunciado2_20250366_20250272\\vistas\u002B\\formularios\\frmnotas.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CA1090C-9A20-422B-A6F8-E4BEBAA4E1D3}|Vistas\u002B\\Vistas.csproj|solutionrelative:vistas\u002B\\formularios\\frmnotas.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA1090C-9A20-422B-A6F8-E4BEBAA4E1D3}|Vistas\u002B\\Vistas.csproj|c:\\users\\usuario\\desktop\\enunciado2_20250366_20250272\\enunciado2_20250366_20250272\\enunciado2_20250366_20250272\\vistas\u002B\\formularios\\frmnotas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CA1090C-9A20-422B-A6F8-E4BEBAA4E1D3}|Vistas\u002B\\Vistas.csproj|solutionrelative:vistas\u002B\\formularios\\frmnotas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3529831D-666E-49AF-86F7-F2558570EC3B}|Modelo\\Modelo.csproj|C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\modelo\\entidades\\materias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3529831D-666E-49AF-86F7-F2558570EC3B}|Modelo\\Modelo.csproj|solutionrelative:modelo\\entidades\\materias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA1090C-9A20-422B-A6F8-E4BEBAA4E1D3}|Vistas\u002B\\Vistas\u002B.csproj|C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\vistas\u002B\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CA1090C-9A20-422B-A6F8-E4BEBAA4E1D3}|Vistas\u002B\\Vistas\u002B.csproj|solutionrelative:vistas\u002B\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA1090C-9A20-422B-A6F8-E4BEBAA4E1D3}|Vistas\u002B\\Vistas\u002B.csproj|C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\vistas\u002B\\formularios\\inicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9CA1090C-9A20-422B-A6F8-E4BEBAA4E1D3}|Vistas\u002B\\Vistas\u002B.csproj|solutionrelative:vistas\u002B\\formularios\\inicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA1090C-9A20-422B-A6F8-E4BEBAA4E1D3}|Vistas\u002B\\Vistas\u002B.csproj|C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\vistas\u002B\\formularios\\estudiantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9CA1090C-9A20-422B-A6F8-E4BEBAA4E1D3}|Vistas\u002B\\Vistas\u002B.csproj|solutionrelative:vistas\u002B\\formularios\\estudiantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3529831D-666E-49AF-86F7-F2558570EC3B}|Modelo\\Modelo.csproj|C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\modelo\\conexion\\conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3529831D-666E-49AF-86F7-F2558570EC3B}|Modelo\\Modelo.csproj|solutionrelative:modelo\\conexion\\conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA1090C-9A20-422B-A6F8-E4BEBAA4E1D3}|Vistas\u002B\\Vistas\u002B.csproj|C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\vistas\u002B\\formularios\\estudiantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CA1090C-9A20-422B-A6F8-E4BEBAA4E1D3}|Vistas\u002B\\Vistas\u002B.csproj|solutionrelative:vistas\u002B\\formularios\\estudiantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA1090C-9A20-422B-A6F8-E4BEBAA4E1D3}|Vistas\u002B\\Vistas\u002B.csproj|C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\vistas\u002B\\controles\\redondearboton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CA1090C-9A20-422B-A6F8-E4BEBAA4E1D3}|Vistas\u002B\\Vistas\u002B.csproj|solutionrelative:vistas\u002B\\controles\\redondearboton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA1090C-9A20-422B-A6F8-E4BEBAA4E1D3}|Vistas\u002B\\Vistas\u002B.csproj|C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\vistas\u002B\\controles\\redondearboton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9CA1090C-9A20-422B-A6F8-E4BEBAA4E1D3}|Vistas\u002B\\Vistas\u002B.csproj|solutionrelative:vistas\u002B\\controles\\redondearboton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Vistas\u002B||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmNotas.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Vistas\u002B\\Formularios\\frmNotas.Designer.cs",
+              "RelativeDocumentMoniker": "Vistas\u002B\\Formularios\\frmNotas.Designer.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Vistas\u002B\\Formularios\\frmNotas.Designer.cs",
+              "RelativeToolTip": "Vistas\u002B\\Formularios\\frmNotas.Designer.cs",
+              "ViewState": "AgIAAFsBAAAAAAAAAAAtwGsBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T02:44:36.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Vistas\u002B\\Program.cs",
+              "RelativeDocumentMoniker": "Vistas\u002B\\Program.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Vistas\u002B\\Program.cs",
+              "RelativeToolTip": "Vistas\u002B\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAjwBUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T02:42:26.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmInicio.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Vistas\u002B\\Formularios\\frmInicio.cs",
+              "RelativeDocumentMoniker": "Vistas\u002B\\Formularios\\frmInicio.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Vistas\u002B\\Formularios\\frmInicio.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Vistas\u002B\\Formularios\\frmInicio.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T02:37:00.957Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmEstudiantes.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Vistas\u002B\\Formularios\\frmEstudiantes.cs",
+              "RelativeDocumentMoniker": "Vistas\u002B\\Formularios\\frmEstudiantes.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Vistas\u002B\\Formularios\\frmEstudiantes.cs [Dise\u00F1o]*",
+              "RelativeToolTip": "Vistas\u002B\\Formularios\\frmEstudiantes.cs [Dise\u00F1o]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T02:20:24.76Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmNotas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Vistas\u002B\\Formularios\\frmNotas.cs",
+              "RelativeDocumentMoniker": "Vistas\u002B\\Formularios\\frmNotas.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Vistas\u002B\\Formularios\\frmNotas.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Vistas\u002B\\Formularios\\frmNotas.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T20:53:57.085Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Inicio.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Vistas\u002B\\Formularios\\Inicio.cs",
+              "RelativeDocumentMoniker": "Vistas\u002B\\Formularios\\Inicio.cs",
+              "ToolTip": "C:\\Users\\hesse\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Vistas\u002B\\Formularios\\Inicio.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\hesse\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Vistas\u002B\\Formularios\\Inicio.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T15:25:43.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmNotas.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Vistas\u002B\\Formularios\\frmNotas.cs",
+              "RelativeDocumentMoniker": "Vistas\u002B\\Formularios\\frmNotas.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Vistas\u002B\\Formularios\\frmNotas.cs",
+              "RelativeToolTip": "Vistas\u002B\\Formularios\\frmNotas.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAmwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:05:51.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Materias.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Modelo\\Entidades\\Materias.cs",
+              "RelativeDocumentMoniker": "Modelo\\Entidades\\Materias.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Modelo\\Entidades\\Materias.cs",
+              "RelativeToolTip": "Modelo\\Entidades\\Materias.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:04:34.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Estudiantes.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Vistas\u002B\\Formularios\\Estudiantes.cs",
+              "RelativeDocumentMoniker": "Vistas\u002B\\Formularios\\Estudiantes.cs",
+              "ToolTip": "C:\\Users\\hesse\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Vistas\u002B\\Formularios\\Estudiantes.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\hesse\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Vistas\u002B\\Formularios\\Estudiantes.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T15:52:24.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Vistas\u002B\\Program.cs",
+              "RelativeDocumentMoniker": "Vistas\u002B\\Program.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Vistas\u002B\\Program.cs",
+              "RelativeToolTip": "Vistas\u002B\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAjwBUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T15:37:51.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Vistas\u002B",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Vistas\u002B\\Vistas\u002B.csproj",
+              "RelativeDocumentMoniker": "Vistas\u002B\\Vistas\u002B.csproj",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Vistas\u002B\\Vistas\u002B.csproj",
+              "RelativeToolTip": "Vistas\u002B\\Vistas\u002B.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-16T15:32:17.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RedondearBoton.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Vistas\u002B\\Controles\\RedondearBoton.cs",
+              "RelativeDocumentMoniker": "Vistas\u002B\\Controles\\RedondearBoton.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Vistas\u002B\\Controles\\RedondearBoton.cs",
+              "RelativeToolTip": "Vistas\u002B\\Controles\\RedondearBoton.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAmwIIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T15:36:53.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ConexionDB.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Modelo\\Conexion\\ConexionDB.cs",
+              "RelativeDocumentMoniker": "Modelo\\Conexion\\ConexionDB.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Modelo\\Conexion\\ConexionDB.cs",
+              "RelativeToolTip": "Modelo\\Conexion\\ConexionDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:04:25.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RedondearBoton.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Vistas\u002B\\Controles\\RedondearBoton.cs",
+              "RelativeDocumentMoniker": "Vistas\u002B\\Controles\\RedondearBoton.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Vistas\u002B\\Controles\\RedondearBoton.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Estudiante\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Vistas\u002B\\Controles\\RedondearBoton.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T15:37:20.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Estudiantes.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Vistas\u002B\\Formularios\\Estudiantes.cs",
+              "RelativeDocumentMoniker": "Vistas\u002B\\Formularios\\Estudiantes.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Enunciado2_20250366_20250272\\Vistas\u002B\\Formularios\\Estudiantes.cs",
+              "RelativeToolTip": "Vistas\u002B\\Formularios\\Estudiantes.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAkwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T15:55:17.532Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

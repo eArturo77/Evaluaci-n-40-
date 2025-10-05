@@ -1,0 +1,44 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+using Modelo.Entidades;
+
+namespace Vistas_.Formularios
+{
+    public partial class frmInicio : Form
+    {
+        public frmInicio()
+        {
+            InitializeComponent();
+        }
+
+        private void btnNotas_Click(object sender, EventArgs e)
+        {
+            frmNotas formularioNotas = new frmNotas();
+            formularioNotas.FormClosed += (s, args) => this.Show();
+            formularioNotas.Show();
+            this.Hide();
+        }
+
+        private void frmEstudiantes_Load(object sender, EventArgs e)
+        {
+            txtNombre.Text = Session.NombreEstudiante;
+            txtCarnet.Text = Session.CarnetEstudiante.ToString();
+            txtSeccion.Text = Session.Seccion;
+        }
+
+        private void btnPerfil_Click(object sender, EventArgs e)
+        {
+            frmPerfilEstudiante formularioNotas = new frmPerfilEstudiante();
+            formularioNotas.FormClosed += (s, args) => this.Show();
+            formularioNotas.Show();
+            this.Hide();
+        }
+    }
+}

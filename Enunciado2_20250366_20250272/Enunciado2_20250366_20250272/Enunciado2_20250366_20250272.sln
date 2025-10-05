@@ -1,0 +1,39 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Modelo", "Modelo", "{F96161BB-FA4D-422B-9E25-29E8837A65ED}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Vistas", "Vistas", "{C3442398-5271-48FC-AB93-2C323AEB76FD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Modelo", "Modelo\Modelo.csproj", "{3529831D-666E-49AF-86F7-F2558570EC3B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vistas", "Vistas+\Vistas.csproj", "{9CA1090C-9A20-422B-A6F8-E4BEBAA4E1D3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3529831D-666E-49AF-86F7-F2558570EC3B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3529831D-666E-49AF-86F7-F2558570EC3B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3529831D-666E-49AF-86F7-F2558570EC3B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3529831D-666E-49AF-86F7-F2558570EC3B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9CA1090C-9A20-422B-A6F8-E4BEBAA4E1D3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9CA1090C-9A20-422B-A6F8-E4BEBAA4E1D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9CA1090C-9A20-422B-A6F8-E4BEBAA4E1D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9CA1090C-9A20-422B-A6F8-E4BEBAA4E1D3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{3529831D-666E-49AF-86F7-F2558570EC3B} = {F96161BB-FA4D-422B-9E25-29E8837A65ED}
+		{9CA1090C-9A20-422B-A6F8-E4BEBAA4E1D3} = {C3442398-5271-48FC-AB93-2C323AEB76FD}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {99C17C66-F9AC-46CC-8FE0-366F2B49B07C}
+	EndGlobalSection
+EndGlobal
