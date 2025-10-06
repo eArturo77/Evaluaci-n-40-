@@ -138,7 +138,6 @@
             this.ClientSize = new System.Drawing.Size(684, 561);
             this.Controls.Add(this.pnlLogin);
             this.Name = "frmLogin";
-            this.Load += new System.EventHandler(this.frmInicio_Load);
             this.pnlLogin.ResumeLayout(false);
             this.pnlLogin.PerformLayout();
             this.pnlContraseña.ResumeLayout(false);

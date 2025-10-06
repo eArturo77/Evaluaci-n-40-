@@ -163,6 +163,9 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Conexion\ConexionDB.cs" />
+    <Compile Include="Entidades\AsignacionNotas.cs" />
+    <Compile Include="Entidades\Estudiantes.cs" />
+    <Compile Include="Entidades\MateriaProfesor.cs" />
     <Compile Include="Entidades\Materias.cs" />
     <Compile Include="Entidades\session.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />

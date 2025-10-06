@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.dataGridView1 = new System.Windows.Forms.DataGridView();
+            this.dgvEstudiantes = new System.Windows.Forms.DataGridView();
             this.label1 = new System.Windows.Forms.Label();
             this.label5 = new System.Windows.Forms.Label();
             this.btnPerfil = new Vistas.Clases.RedondearBoton();
@@ -36,27 +36,23 @@
             this.textBox4 = new System.Windows.Forms.TextBox();
             this.label2 = new System.Windows.Forms.Label();
             this.btnMateria = new Vistas.Clases.RedondearBoton();
-            this.redondearBoton1 = new Vistas.Clases.RedondearBoton();
-            this.textBox1 = new System.Windows.Forms.TextBox();
-            this.redondearBoton2 = new Vistas.Clases.RedondearBoton();
-            this.redondearBoton3 = new Vistas.Clases.RedondearBoton();
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvEstudiantes)).BeginInit();
             this.SuspendLayout();
             // 
-            // dataGridView1
+            // dgvEstudiantes
             // 
-            this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridView1.Location = new System.Drawing.Point(384, 257);
-            this.dataGridView1.Name = "dataGridView1";
-            this.dataGridView1.Size = new System.Drawing.Size(888, 392);
-            this.dataGridView1.TabIndex = 0;
+            this.dgvEstudiantes.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvEstudiantes.Location = new System.Drawing.Point(384, 257);
+            this.dgvEstudiantes.Name = "dgvEstudiantes";
+            this.dgvEstudiantes.Size = new System.Drawing.Size(888, 392);
+            this.dgvEstudiantes.TabIndex = 0;
             // 
             // label1
             // 
             this.label1.AutoSize = true;
             this.label1.BackColor = System.Drawing.Color.Transparent;
             this.label1.Font = new System.Drawing.Font("Microsoft YaHei UI", 26.25F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(357, 79);
+            this.label1.Location = new System.Drawing.Point(620, 72);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(223, 46);
             this.label1.TabIndex = 5;
@@ -70,9 +66,9 @@
             this.label5.ForeColor = System.Drawing.Color.Blue;
             this.label5.Location = new System.Drawing.Point(1004, 32);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(65, 20);
+            this.label5.Size = new System.Drawing.Size(50, 20);
             this.label5.TabIndex = 22;
-            this.label5.Text = "Cursos";
+            this.label5.Text = "Años";
             // 
             // btnPerfil
             // 
@@ -90,6 +86,7 @@
             this.btnPerfil.TabIndex = 21;
             this.btnPerfil.Text = "Mi Perfil";
             this.btnPerfil.UseVisualStyleBackColor = false;
+            this.btnPerfil.Click += new System.EventHandler(this.btnPerfil_Click);
             // 
             // btnNotas
             // 
@@ -107,12 +104,13 @@
             this.btnNotas.TabIndex = 20;
             this.btnNotas.Text = "Inicio";
             this.btnNotas.UseVisualStyleBackColor = false;
+            this.btnNotas.Click += new System.EventHandler(this.btnNotas_Click);
             // 
             // textBox4
             // 
             this.textBox4.BackColor = System.Drawing.Color.White;
             this.textBox4.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox4.Location = new System.Drawing.Point(849, 79);
+            this.textBox4.Location = new System.Drawing.Point(849, 159);
             this.textBox4.Name = "textBox4";
             this.textBox4.Size = new System.Drawing.Size(423, 38);
             this.textBox4.TabIndex = 31;
@@ -122,7 +120,7 @@
             this.label2.AutoSize = true;
             this.label2.BackColor = System.Drawing.Color.Transparent;
             this.label2.Font = new System.Drawing.Font("Microsoft YaHei UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(663, 88);
+            this.label2.Location = new System.Drawing.Point(663, 168);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(180, 25);
             this.label2.TabIndex = 32;
@@ -134,7 +132,7 @@
             this.btnMateria.BorderRadius = 30;
             this.btnMateria.BorderSize = 0;
             this.btnMateria.Font = new System.Drawing.Font("Microsoft YaHei UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnMateria.Location = new System.Drawing.Point(73, 172);
+            this.btnMateria.Location = new System.Drawing.Point(64, 351);
             this.btnMateria.Name = "btnMateria";
             this.btnMateria.Size = new System.Drawing.Size(194, 105);
             this.btnMateria.TabIndex = 33;
@@ -142,64 +140,12 @@
             this.btnMateria.UseVisualStyleBackColor = true;
             this.btnMateria.Click += new System.EventHandler(this.btnMateria_Click);
             // 
-            // redondearBoton1
-            // 
-            this.redondearBoton1.BorderColor = System.Drawing.Color.Aquamarine;
-            this.redondearBoton1.BorderRadius = 30;
-            this.redondearBoton1.BorderSize = 0;
-            this.redondearBoton1.Font = new System.Drawing.Font("Microsoft YaHei UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.redondearBoton1.Location = new System.Drawing.Point(73, 300);
-            this.redondearBoton1.Name = "redondearBoton1";
-            this.redondearBoton1.Size = new System.Drawing.Size(194, 105);
-            this.redondearBoton1.TabIndex = 34;
-            this.redondearBoton1.Text = "Añadir";
-            this.redondearBoton1.UseVisualStyleBackColor = true;
-            // 
-            // textBox1
-            // 
-            this.textBox1.BackColor = System.Drawing.Color.White;
-            this.textBox1.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox1.Location = new System.Drawing.Point(807, 172);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(423, 38);
-            this.textBox1.TabIndex = 35;
-            // 
-            // redondearBoton2
-            // 
-            this.redondearBoton2.BorderColor = System.Drawing.Color.Aquamarine;
-            this.redondearBoton2.BorderRadius = 30;
-            this.redondearBoton2.BorderSize = 0;
-            this.redondearBoton2.Font = new System.Drawing.Font("Microsoft YaHei UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.redondearBoton2.Location = new System.Drawing.Point(73, 425);
-            this.redondearBoton2.Name = "redondearBoton2";
-            this.redondearBoton2.Size = new System.Drawing.Size(194, 105);
-            this.redondearBoton2.TabIndex = 36;
-            this.redondearBoton2.Text = "Editar";
-            this.redondearBoton2.UseVisualStyleBackColor = true;
-            // 
-            // redondearBoton3
-            // 
-            this.redondearBoton3.BorderColor = System.Drawing.Color.Aquamarine;
-            this.redondearBoton3.BorderRadius = 30;
-            this.redondearBoton3.BorderSize = 0;
-            this.redondearBoton3.Font = new System.Drawing.Font("Microsoft YaHei UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.redondearBoton3.Location = new System.Drawing.Point(73, 549);
-            this.redondearBoton3.Name = "redondearBoton3";
-            this.redondearBoton3.Size = new System.Drawing.Size(194, 105);
-            this.redondearBoton3.TabIndex = 37;
-            this.redondearBoton3.Text = "Eliminar";
-            this.redondearBoton3.UseVisualStyleBackColor = true;
-            // 
             // frmSeccionA
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackgroundImage = global::Vistas_.Properties.Resources.Desktop___10__7_;
             this.ClientSize = new System.Drawing.Size(1284, 661);
-            this.Controls.Add(this.redondearBoton3);
-            this.Controls.Add(this.redondearBoton2);
-            this.Controls.Add(this.textBox1);
-            this.Controls.Add(this.redondearBoton1);
             this.Controls.Add(this.btnMateria);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.textBox4);
@@ -207,10 +153,11 @@
             this.Controls.Add(this.btnPerfil);
             this.Controls.Add(this.btnNotas);
             this.Controls.Add(this.label1);
-            this.Controls.Add(this.dataGridView1);
+            this.Controls.Add(this.dgvEstudiantes);
             this.Name = "frmSeccionA";
             this.Text = "frmSeccionA";
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
+            this.Load += new System.EventHandler(this.frmSeccionA_Load);
+            ((System.ComponentModel.ISupportInitialize)(this.dgvEstudiantes)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -218,7 +165,7 @@
 
         #endregion
 
-        private System.Windows.Forms.DataGridView dataGridView1;
+        private System.Windows.Forms.DataGridView dgvEstudiantes;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label label5;
         private Vistas.Clases.RedondearBoton btnPerfil;
@@ -226,9 +173,5 @@
         private System.Windows.Forms.TextBox textBox4;
         private System.Windows.Forms.Label label2;
         private Vistas.Clases.RedondearBoton btnMateria;
-        private Vistas.Clases.RedondearBoton redondearBoton1;
-        private System.Windows.Forms.TextBox textBox1;
-        private Vistas.Clases.RedondearBoton redondearBoton2;
-        private Vistas.Clases.RedondearBoton redondearBoton3;
     }
 }

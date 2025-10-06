@@ -49,17 +49,17 @@
     <Compile Include="Controles\RedondearBoton.cs">
       <SubType>Component</SubType>
     </Compile>
+    <Compile Include="Formularios\frmAsignarNotas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmAsignarNotas.Designer.cs">
+      <DependentUpon>frmAsignarNotas.cs</DependentUpon>
+    </Compile>
     <Compile Include="Formularios\frmAños.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Formularios\frmAños.Designer.cs">
       <DependentUpon>frmAños.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Formularios\frmCursosP.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Formularios\frmCursosP.Designer.cs">
-      <DependentUpon>frmCursosP.cs</DependentUpon>
     </Compile>
     <Compile Include="Formularios\frmInicio.cs">
       <SubType>Form</SubType>
@@ -117,11 +117,11 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Formularios\frmAsignarNotas.resx">
+      <DependentUpon>frmAsignarNotas.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Formularios\frmAños.resx">
       <DependentUpon>frmAños.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Formularios\frmCursosP.resx">
-      <DependentUpon>frmCursosP.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Formularios\frmInicio.resx">
       <DependentUpon>frmInicio.cs</DependentUpon>
@@ -256,6 +256,15 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\Desktop - 10 %287%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sinImagen.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bicho2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\maxresdefault %281%29.jpg" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

@@ -29,8 +29,6 @@
         private void InitializeComponent()
         {
             this.label3 = new System.Windows.Forms.Label();
-            this.btnNotas = new Vistas.Clases.RedondearBoton();
-            this.btnInicio = new Vistas.Clases.RedondearBoton();
             this.label4 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
@@ -40,21 +38,23 @@
             this.label8 = new System.Windows.Forms.Label();
             this.backgroundWorker1 = new System.ComponentModel.BackgroundWorker();
             this.pnlCarnet = new System.Windows.Forms.Panel();
-            this.label9 = new System.Windows.Forms.Label();
+            this.lblCarnet = new System.Windows.Forms.Label();
             this.pnlNie = new System.Windows.Forms.Panel();
-            this.label10 = new System.Windows.Forms.Label();
+            this.lblNie = new System.Windows.Forms.Label();
             this.pnlCorreo = new System.Windows.Forms.Panel();
-            this.label11 = new System.Windows.Forms.Label();
+            this.lblCorreo = new System.Windows.Forms.Label();
             this.pnlGrado = new System.Windows.Forms.Panel();
-            this.label12 = new System.Windows.Forms.Label();
+            this.lblGrado = new System.Windows.Forms.Label();
             this.pnlSeccion = new System.Windows.Forms.Panel();
-            this.label13 = new System.Windows.Forms.Label();
+            this.lblSeccion = new System.Windows.Forms.Label();
             this.pnlEspecialidad = new System.Windows.Forms.Panel();
-            this.label14 = new System.Windows.Forms.Label();
-            this.label1 = new System.Windows.Forms.Label();
+            this.lblEspecialidad = new System.Windows.Forms.Label();
+            this.lblNombre = new System.Windows.Forms.Label();
             this.pnlFoto = new System.Windows.Forms.Panel();
             this.btnCerrarSesion = new System.Windows.Forms.Button();
             this.label15 = new System.Windows.Forms.Label();
+            this.btnNotas = new Vistas.Clases.RedondearBoton();
+            this.btnInicio = new Vistas.Clases.RedondearBoton();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.pnlCarnet.SuspendLayout();
             this.pnlNie.SuspendLayout();
@@ -75,42 +75,6 @@
             this.label3.Size = new System.Drawing.Size(70, 18);
             this.label3.TabIndex = 29;
             this.label3.Text = "Mi Perfil";
-            // 
-            // btnNotas
-            // 
-            this.btnNotas.BackColor = System.Drawing.Color.White;
-            this.btnNotas.BorderColor = System.Drawing.Color.Aquamarine;
-            this.btnNotas.BorderRadius = 30;
-            this.btnNotas.BorderSize = 0;
-            this.btnNotas.FlatAppearance.BorderSize = 0;
-            this.btnNotas.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnNotas.Font = new System.Drawing.Font("Microsoft YaHei UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnNotas.ForeColor = System.Drawing.Color.Blue;
-            this.btnNotas.Location = new System.Drawing.Point(987, 12);
-            this.btnNotas.Name = "btnNotas";
-            this.btnNotas.Size = new System.Drawing.Size(135, 31);
-            this.btnNotas.TabIndex = 28;
-            this.btnNotas.Text = "Notas";
-            this.btnNotas.UseVisualStyleBackColor = false;
-            this.btnNotas.Click += new System.EventHandler(this.btnNotas_Click);
-            // 
-            // btnInicio
-            // 
-            this.btnInicio.BackColor = System.Drawing.Color.White;
-            this.btnInicio.BorderColor = System.Drawing.Color.Aquamarine;
-            this.btnInicio.BorderRadius = 30;
-            this.btnInicio.BorderSize = 0;
-            this.btnInicio.FlatAppearance.BorderSize = 0;
-            this.btnInicio.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnInicio.Font = new System.Drawing.Font("Microsoft YaHei UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnInicio.ForeColor = System.Drawing.Color.Blue;
-            this.btnInicio.Location = new System.Drawing.Point(831, 12);
-            this.btnInicio.Name = "btnInicio";
-            this.btnInicio.Size = new System.Drawing.Size(135, 31);
-            this.btnInicio.TabIndex = 27;
-            this.btnInicio.Text = "Inicio";
-            this.btnInicio.UseVisualStyleBackColor = false;
-            this.btnInicio.Click += new System.EventHandler(this.btnInicio_Click);
             // 
             // label4
             // 
@@ -136,6 +100,7 @@
             // 
             // pictureBox1
             // 
+            this.pictureBox1.Image = global::Vistas_.Properties.Resources.sinImagen;
             this.pictureBox1.Location = new System.Drawing.Point(815, 296);
             this.pictureBox1.Name = "pictureBox1";
             this.pictureBox1.Size = new System.Drawing.Size(203, 174);
@@ -189,134 +154,134 @@
             // 
             // pnlCarnet
             // 
-            this.pnlCarnet.Controls.Add(this.label9);
+            this.pnlCarnet.Controls.Add(this.lblCarnet);
             this.pnlCarnet.Controls.Add(this.label2);
             this.pnlCarnet.Location = new System.Drawing.Point(247, 245);
             this.pnlCarnet.Name = "pnlCarnet";
             this.pnlCarnet.Size = new System.Drawing.Size(206, 68);
             this.pnlCarnet.TabIndex = 41;
             // 
-            // label9
+            // lblCarnet
             // 
-            this.label9.AutoSize = true;
-            this.label9.BackColor = System.Drawing.Color.Transparent;
-            this.label9.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label9.Location = new System.Drawing.Point(52, 28);
-            this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(71, 16);
-            this.label9.TabIndex = 49;
-            this.label9.Text = "20250272";
+            this.lblCarnet.AutoSize = true;
+            this.lblCarnet.BackColor = System.Drawing.Color.Transparent;
+            this.lblCarnet.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblCarnet.Location = new System.Drawing.Point(52, 28);
+            this.lblCarnet.Name = "lblCarnet";
+            this.lblCarnet.Size = new System.Drawing.Size(71, 16);
+            this.lblCarnet.TabIndex = 49;
+            this.lblCarnet.Text = "20250272";
             // 
             // pnlNie
             // 
-            this.pnlNie.Controls.Add(this.label10);
+            this.pnlNie.Controls.Add(this.lblNie);
             this.pnlNie.Controls.Add(this.label5);
             this.pnlNie.Location = new System.Drawing.Point(524, 245);
             this.pnlNie.Name = "pnlNie";
             this.pnlNie.Size = new System.Drawing.Size(206, 68);
             this.pnlNie.TabIndex = 42;
             // 
-            // label10
+            // lblNie
             // 
-            this.label10.AutoSize = true;
-            this.label10.BackColor = System.Drawing.Color.Transparent;
-            this.label10.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label10.Location = new System.Drawing.Point(62, 28);
-            this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(71, 16);
-            this.label10.TabIndex = 48;
-            this.label10.Text = "19774187";
+            this.lblNie.AutoSize = true;
+            this.lblNie.BackColor = System.Drawing.Color.Transparent;
+            this.lblNie.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblNie.Location = new System.Drawing.Point(62, 28);
+            this.lblNie.Name = "lblNie";
+            this.lblNie.Size = new System.Drawing.Size(71, 16);
+            this.lblNie.TabIndex = 48;
+            this.lblNie.Text = "19774187";
             // 
             // pnlCorreo
             // 
-            this.pnlCorreo.Controls.Add(this.label11);
+            this.pnlCorreo.Controls.Add(this.lblCorreo);
             this.pnlCorreo.Controls.Add(this.label6);
             this.pnlCorreo.Location = new System.Drawing.Point(247, 347);
             this.pnlCorreo.Name = "pnlCorreo";
             this.pnlCorreo.Size = new System.Drawing.Size(483, 68);
             this.pnlCorreo.TabIndex = 43;
             // 
-            // label11
+            // lblCorreo
             // 
-            this.label11.AutoSize = true;
-            this.label11.BackColor = System.Drawing.Color.Transparent;
-            this.label11.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label11.Location = new System.Drawing.Point(124, 36);
-            this.label11.Name = "label11";
-            this.label11.Size = new System.Drawing.Size(201, 16);
-            this.label11.TabIndex = 49;
-            this.label11.Text = "20250272@ricaldone.edu.sv";
+            this.lblCorreo.AutoSize = true;
+            this.lblCorreo.BackColor = System.Drawing.Color.Transparent;
+            this.lblCorreo.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblCorreo.Location = new System.Drawing.Point(124, 36);
+            this.lblCorreo.Name = "lblCorreo";
+            this.lblCorreo.Size = new System.Drawing.Size(201, 16);
+            this.lblCorreo.TabIndex = 49;
+            this.lblCorreo.Text = "20250272@ricaldone.edu.sv";
             // 
             // pnlGrado
             // 
-            this.pnlGrado.Controls.Add(this.label12);
+            this.pnlGrado.Controls.Add(this.lblGrado);
             this.pnlGrado.Controls.Add(this.label7);
             this.pnlGrado.Location = new System.Drawing.Point(247, 431);
             this.pnlGrado.Name = "pnlGrado";
             this.pnlGrado.Size = new System.Drawing.Size(206, 68);
             this.pnlGrado.TabIndex = 44;
             // 
-            // label12
+            // lblGrado
             // 
-            this.label12.AutoSize = true;
-            this.label12.BackColor = System.Drawing.Color.Transparent;
-            this.label12.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label12.Location = new System.Drawing.Point(14, 38);
-            this.label12.Name = "label12";
-            this.label12.Size = new System.Drawing.Size(170, 16);
-            this.label12.TabIndex = 49;
-            this.label12.Text = "Primer Año Bachillerato";
+            this.lblGrado.AutoSize = true;
+            this.lblGrado.BackColor = System.Drawing.Color.Transparent;
+            this.lblGrado.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblGrado.Location = new System.Drawing.Point(14, 38);
+            this.lblGrado.Name = "lblGrado";
+            this.lblGrado.Size = new System.Drawing.Size(170, 16);
+            this.lblGrado.TabIndex = 49;
+            this.lblGrado.Text = "Primer Año Bachillerato";
             // 
             // pnlSeccion
             // 
-            this.pnlSeccion.Controls.Add(this.label13);
+            this.pnlSeccion.Controls.Add(this.lblSeccion);
             this.pnlSeccion.Controls.Add(this.label4);
             this.pnlSeccion.Location = new System.Drawing.Point(524, 431);
             this.pnlSeccion.Name = "pnlSeccion";
             this.pnlSeccion.Size = new System.Drawing.Size(206, 68);
             this.pnlSeccion.TabIndex = 45;
             // 
-            // label13
+            // lblSeccion
             // 
-            this.label13.AutoSize = true;
-            this.label13.BackColor = System.Drawing.Color.Transparent;
-            this.label13.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label13.Location = new System.Drawing.Point(79, 38);
-            this.label13.Name = "label13";
-            this.label13.Size = new System.Drawing.Size(30, 16);
-            this.label13.TabIndex = 49;
-            this.label13.Text = "B-4";
+            this.lblSeccion.AutoSize = true;
+            this.lblSeccion.BackColor = System.Drawing.Color.Transparent;
+            this.lblSeccion.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblSeccion.Location = new System.Drawing.Point(79, 38);
+            this.lblSeccion.Name = "lblSeccion";
+            this.lblSeccion.Size = new System.Drawing.Size(30, 16);
+            this.lblSeccion.TabIndex = 49;
+            this.lblSeccion.Text = "B-4";
             // 
             // pnlEspecialidad
             // 
-            this.pnlEspecialidad.Controls.Add(this.label14);
+            this.pnlEspecialidad.Controls.Add(this.lblEspecialidad);
             this.pnlEspecialidad.Controls.Add(this.label8);
             this.pnlEspecialidad.Location = new System.Drawing.Point(247, 522);
             this.pnlEspecialidad.Name = "pnlEspecialidad";
             this.pnlEspecialidad.Size = new System.Drawing.Size(483, 68);
             this.pnlEspecialidad.TabIndex = 46;
             // 
-            // label14
+            // lblEspecialidad
             // 
-            this.label14.AutoSize = true;
-            this.label14.BackColor = System.Drawing.Color.Transparent;
-            this.label14.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label14.Location = new System.Drawing.Point(114, 30);
-            this.label14.Name = "label14";
-            this.label14.Size = new System.Drawing.Size(166, 16);
-            this.label14.TabIndex = 49;
-            this.label14.Text = "Desarrollo de Software";
+            this.lblEspecialidad.AutoSize = true;
+            this.lblEspecialidad.BackColor = System.Drawing.Color.Transparent;
+            this.lblEspecialidad.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblEspecialidad.Location = new System.Drawing.Point(114, 30);
+            this.lblEspecialidad.Name = "lblEspecialidad";
+            this.lblEspecialidad.Size = new System.Drawing.Size(166, 16);
+            this.lblEspecialidad.TabIndex = 49;
+            this.lblEspecialidad.Text = "Desarrollo de Software";
             // 
-            // label1
+            // lblNombre
             // 
-            this.label1.AutoSize = true;
-            this.label1.BackColor = System.Drawing.Color.Transparent;
-            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(751, 500);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(323, 24);
-            this.label1.TabIndex = 47;
-            this.label1.Text = "Arturo de Jesús Valencia Argueta";
+            this.lblNombre.AutoSize = true;
+            this.lblNombre.BackColor = System.Drawing.Color.Transparent;
+            this.lblNombre.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblNombre.Location = new System.Drawing.Point(751, 500);
+            this.lblNombre.Name = "lblNombre";
+            this.lblNombre.Size = new System.Drawing.Size(323, 24);
+            this.lblNombre.TabIndex = 47;
+            this.lblNombre.Text = "Arturo de Jesús Valencia Argueta";
             // 
             // pnlFoto
             // 
@@ -346,6 +311,42 @@
             this.label15.TabIndex = 50;
             this.label15.Text = "Mi Perfil";
             // 
+            // btnNotas
+            // 
+            this.btnNotas.BackColor = System.Drawing.Color.White;
+            this.btnNotas.BorderColor = System.Drawing.Color.Aquamarine;
+            this.btnNotas.BorderRadius = 30;
+            this.btnNotas.BorderSize = 0;
+            this.btnNotas.FlatAppearance.BorderSize = 0;
+            this.btnNotas.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnNotas.Font = new System.Drawing.Font("Microsoft YaHei UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnNotas.ForeColor = System.Drawing.Color.Blue;
+            this.btnNotas.Location = new System.Drawing.Point(987, 12);
+            this.btnNotas.Name = "btnNotas";
+            this.btnNotas.Size = new System.Drawing.Size(135, 31);
+            this.btnNotas.TabIndex = 28;
+            this.btnNotas.Text = "Notas";
+            this.btnNotas.UseVisualStyleBackColor = false;
+            this.btnNotas.Click += new System.EventHandler(this.btnNotas_Click);
+            // 
+            // btnInicio
+            // 
+            this.btnInicio.BackColor = System.Drawing.Color.White;
+            this.btnInicio.BorderColor = System.Drawing.Color.Aquamarine;
+            this.btnInicio.BorderRadius = 30;
+            this.btnInicio.BorderSize = 0;
+            this.btnInicio.FlatAppearance.BorderSize = 0;
+            this.btnInicio.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnInicio.Font = new System.Drawing.Font("Microsoft YaHei UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnInicio.ForeColor = System.Drawing.Color.Blue;
+            this.btnInicio.Location = new System.Drawing.Point(831, 12);
+            this.btnInicio.Name = "btnInicio";
+            this.btnInicio.Size = new System.Drawing.Size(135, 31);
+            this.btnInicio.TabIndex = 27;
+            this.btnInicio.Text = "Inicio";
+            this.btnInicio.UseVisualStyleBackColor = false;
+            this.btnInicio.Click += new System.EventHandler(this.btnInicio_Click);
+            // 
             // frmPerfilEstudiante
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -354,7 +355,7 @@
             this.ClientSize = new System.Drawing.Size(1284, 661);
             this.Controls.Add(this.label15);
             this.Controls.Add(this.btnCerrarSesion);
-            this.Controls.Add(this.label1);
+            this.Controls.Add(this.lblNombre);
             this.Controls.Add(this.pnlSeccion);
             this.Controls.Add(this.pnlGrado);
             this.Controls.Add(this.pnlCarnet);
@@ -406,14 +407,14 @@
         private System.Windows.Forms.Panel pnlGrado;
         private System.Windows.Forms.Panel pnlSeccion;
         private System.Windows.Forms.Panel pnlEspecialidad;
-        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label lblNombre;
         private System.Windows.Forms.Panel pnlFoto;
-        private System.Windows.Forms.Label label9;
-        private System.Windows.Forms.Label label10;
-        private System.Windows.Forms.Label label11;
-        private System.Windows.Forms.Label label12;
-        private System.Windows.Forms.Label label13;
-        private System.Windows.Forms.Label label14;
+        private System.Windows.Forms.Label lblCarnet;
+        private System.Windows.Forms.Label lblNie;
+        private System.Windows.Forms.Label lblCorreo;
+        private System.Windows.Forms.Label lblGrado;
+        private System.Windows.Forms.Label lblSeccion;
+        private System.Windows.Forms.Label lblEspecialidad;
         private System.Windows.Forms.Button btnCerrarSesion;
         private System.Windows.Forms.Label label15;
     }

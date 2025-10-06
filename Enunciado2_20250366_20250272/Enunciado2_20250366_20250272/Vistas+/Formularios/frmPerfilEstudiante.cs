@@ -8,6 +8,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using Modelo.Entidades;
 
 namespace Vistas_.Formularios
 {
@@ -20,6 +21,31 @@ namespace Vistas_.Formularios
 
         private void frmPerfilEstudiante_Load(object sender, EventArgs e)
         {
+            lblCarnet.Text = Session.CarnetEstudiante.ToString();
+            lblCorreo.Text = Session.Correo;
+            lblGrado.Text = Session.Grado;
+            lblSeccion.Text = Session.Seccion;
+            lblEspecialidad.Text = Session.Especialidad;
+            lblNombre.Text = Session.NombreEstudiante;
+
+
+            switch (Session.CarnetEstudiante)
+            {
+                case 20250000:
+                    pictureBox1.Image = Properties.Resources.Bicho1;
+                    break;
+
+                case 20250001:
+                    pictureBox1.Image = Properties.Resources.bicho2;
+                    break;
+
+                default:
+                    pictureBox1.Image = Properties.Resources.sinImagen; 
+                    break;
+                }
+
+            pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
+
             RedondearPanel(pnlCarnet,40);
             RedondearPanel(pnlNie, 40);
             RedondearPanel(pnlCorreo, 40);

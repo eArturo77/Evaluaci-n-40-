@@ -28,7 +28,7 @@ namespace Vistas_.Formularios
 
         private void btnCursos_Click(object sender, EventArgs e)
         {
-            frmCursosP formularioNotas = new frmCursosP();
+            frmAños formularioNotas = new frmAños();
             formularioNotas.FormClosed += (s, args) => this.Show();
             formularioNotas.Show();
             this.Hide();

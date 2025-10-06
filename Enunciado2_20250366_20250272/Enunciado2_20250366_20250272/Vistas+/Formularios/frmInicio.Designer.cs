@@ -39,7 +39,10 @@
             this.btnNotas = new Vistas.Clases.RedondearBoton();
             this.label4 = new System.Windows.Forms.Label();
             this.txtSeccion = new System.Windows.Forms.TextBox();
+            this.label6 = new System.Windows.Forms.Label();
+            this.pictureBox2 = new System.Windows.Forms.PictureBox();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             this.SuspendLayout();
             // 
             // pictureBox1
@@ -94,7 +97,7 @@
             this.label3.BackColor = System.Drawing.Color.Transparent;
             this.label3.Font = new System.Drawing.Font("Microsoft YaHei UI", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label3.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.label3.Location = new System.Drawing.Point(627, 81);
+            this.label3.Location = new System.Drawing.Point(633, 83);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(187, 36);
             this.label3.TabIndex = 15;
@@ -166,12 +169,36 @@
             this.txtSeccion.Size = new System.Drawing.Size(185, 20);
             this.txtSeccion.TabIndex = 25;
             // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.BackColor = System.Drawing.Color.Transparent;
+            this.label6.Font = new System.Drawing.Font("Microsoft YaHei UI", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label6.ForeColor = System.Drawing.SystemColors.ControlText;
+            this.label6.Location = new System.Drawing.Point(615, 473);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(442, 72);
+            this.label6.TabIndex = 32;
+            this.label6.Text = "¡Portal Estudiantil Bienvenidos!\r\n\r\n";
+            // 
+            // pictureBox2
+            // 
+            this.pictureBox2.Image = global::Vistas_.Properties.Resources.maxresdefault__1_;
+            this.pictureBox2.Location = new System.Drawing.Point(493, 206);
+            this.pictureBox2.Name = "pictureBox2";
+            this.pictureBox2.Size = new System.Drawing.Size(668, 217);
+            this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBox2.TabIndex = 31;
+            this.pictureBox2.TabStop = false;
+            // 
             // frmInicio
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackgroundImage = global::Vistas_.Properties.Resources.Desktop_Inicio;
             this.ClientSize = new System.Drawing.Size(1284, 661);
+            this.Controls.Add(this.label6);
+            this.Controls.Add(this.pictureBox2);
             this.Controls.Add(this.label4);
             this.Controls.Add(this.txtSeccion);
             this.Controls.Add(this.label5);
@@ -187,6 +214,7 @@
             this.Text = " ";
             this.Load += new System.EventHandler(this.frmEstudiantes_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -204,5 +232,7 @@
         private System.Windows.Forms.Label label5;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.TextBox txtSeccion;
+        private System.Windows.Forms.Label label6;
+        private System.Windows.Forms.PictureBox pictureBox2;
     }
 }

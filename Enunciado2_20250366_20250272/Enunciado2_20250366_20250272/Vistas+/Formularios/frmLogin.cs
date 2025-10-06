@@ -1,15 +1,8 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
 using System.Drawing;
 using System.Drawing.Drawing2D;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows.Forms;
 using Modelo.Entidades;
-using Vistas.Clases;
 
 namespace Vistas_.Formularios
 {
@@ -20,12 +13,13 @@ namespace Vistas_.Formularios
             InitializeComponent();
         }
 
-        private void frmInicio_Load(object sender, EventArgs e)
+        private void frmLogin_Load(object sender, EventArgs e)
         {
-            RedondearPanel(pnlLogin,40);
+            RedondearPanel(pnlLogin, 40);
             RedondearPanel(pnlCorreo, 40);
-            RedondearPanel(pnlContraseña,40);
+            RedondearPanel(pnlContraseña, 40);
         }
+
         private void RedondearPanel(Panel panel, int radio)
         {
             GraphicsPath path = new GraphicsPath();
@@ -45,35 +39,33 @@ namespace Vistas_.Formularios
                 string correo = txtCorreo.Text.Trim();
                 string contrasena = txtContraseña.Text.Trim();
 
-                LoginService loginService = new LoginService();
-                string rol = loginService.VerificarCredenciales(correo, contrasena);
+                // Usamos el método estático directamente
+                string rol = LoginService.VerificarCredenciales(correo, contrasena);
 
-                if (rol != null)
+                if (!string.IsNullOrEmpty(rol))
                 {
-                    Session.RolUsuario = rol;
+                    // Mensaje antes de ocultar el formulario
+                    MessageBox.Show($"¡Bienvenido! Rol: {rol}");
 
                     if (rol == "Administrador")
                     {
                         new frmSeleccionAdmin().Show();
-                        this.Hide();
-                        MessageBox.Show("¡Bienvenido! Rol: Administrador");
                     }
                     else if (rol == "Maestro")
                     {
                         new frmInicioP().Show();
-                        this.Hide();
-                        MessageBox.Show("¡Bienvenido! Rol: Maestro");
                     }
                     else if (rol == "Estudiante")
                     {
                         new frmInicio().Show();
-                        this.Hide();
-                        MessageBox.Show("¡Bienvenido! Rol: Estudiante");
                     }
                     else
                     {
                         MessageBox.Show("Rol no reconocido.");
+                        return;
                     }
+
+                    this.Hide();
                 }
                 else
                 {

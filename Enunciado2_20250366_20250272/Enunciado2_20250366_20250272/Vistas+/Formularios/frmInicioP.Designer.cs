@@ -37,7 +37,10 @@
             this.textBox1 = new System.Windows.Forms.TextBox();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.btnCursos = new Vistas.Clases.RedondearBoton();
+            this.pictureBox2 = new System.Windows.Forms.PictureBox();
+            this.label4 = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             this.SuspendLayout();
             // 
             // label5
@@ -140,9 +143,31 @@
             this.btnCursos.Name = "btnCursos";
             this.btnCursos.Size = new System.Drawing.Size(135, 31);
             this.btnCursos.TabIndex = 17;
-            this.btnCursos.Text = "Cursos";
+            this.btnCursos.Text = "Años";
             this.btnCursos.UseVisualStyleBackColor = false;
             this.btnCursos.Click += new System.EventHandler(this.btnCursos_Click);
+            // 
+            // pictureBox2
+            // 
+            this.pictureBox2.Image = global::Vistas_.Properties.Resources.maxresdefault__1_;
+            this.pictureBox2.Location = new System.Drawing.Point(495, 202);
+            this.pictureBox2.Name = "pictureBox2";
+            this.pictureBox2.Size = new System.Drawing.Size(668, 217);
+            this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBox2.TabIndex = 29;
+            this.pictureBox2.TabStop = false;
+            // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.BackColor = System.Drawing.Color.Transparent;
+            this.label4.Font = new System.Drawing.Font("Microsoft YaHei UI", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label4.ForeColor = System.Drawing.SystemColors.ControlText;
+            this.label4.Location = new System.Drawing.Point(617, 469);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(442, 72);
+            this.label4.TabIndex = 30;
+            this.label4.Text = "¡Portal Estudiantil Bienvenidos!\r\n\r\n";
             // 
             // frmInicioP
             // 
@@ -150,6 +175,8 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackgroundImage = global::Vistas_.Properties.Resources.Desktop_Inicio;
             this.ClientSize = new System.Drawing.Size(1284, 661);
+            this.Controls.Add(this.label4);
+            this.Controls.Add(this.pictureBox2);
             this.Controls.Add(this.label5);
             this.Controls.Add(this.label3);
             this.Controls.Add(this.btnPerfil);
@@ -162,6 +189,7 @@
             this.Name = "frmInicioP";
             this.Text = "frmInicioP";
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -178,5 +206,7 @@
         private System.Windows.Forms.TextBox textBox1;
         private System.Windows.Forms.PictureBox pictureBox1;
         private Vistas.Clases.RedondearBoton btnCursos;
+        private System.Windows.Forms.PictureBox pictureBox2;
+        private System.Windows.Forms.Label label4;
     }
 }

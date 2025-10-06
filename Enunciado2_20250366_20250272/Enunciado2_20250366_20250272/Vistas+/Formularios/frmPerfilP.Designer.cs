@@ -219,7 +219,7 @@
             this.btnCursos.Name = "btnCursos";
             this.btnCursos.Size = new System.Drawing.Size(135, 31);
             this.btnCursos.TabIndex = 52;
-            this.btnCursos.Text = "Cursos";
+            this.btnCursos.Text = "Años";
             this.btnCursos.UseVisualStyleBackColor = false;
             this.btnCursos.Click += new System.EventHandler(this.btnCursos_Click);
             // 

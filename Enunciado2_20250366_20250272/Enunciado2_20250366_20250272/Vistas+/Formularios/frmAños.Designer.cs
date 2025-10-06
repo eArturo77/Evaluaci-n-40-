@@ -30,10 +30,10 @@
         {
             this.label1 = new System.Windows.Forms.Label();
             this.panel1 = new System.Windows.Forms.Panel();
+            this.label5 = new System.Windows.Forms.Label();
             this.btnTercerAño = new Vistas.Clases.RedondearBoton();
             this.btnSegundoAño = new Vistas.Clases.RedondearBoton();
             this.btnPrimerAño = new Vistas.Clases.RedondearBoton();
-            this.label5 = new System.Windows.Forms.Label();
             this.btnPerfil = new Vistas.Clases.RedondearBoton();
             this.btnNotas = new Vistas.Clases.RedondearBoton();
             this.panel1.SuspendLayout();
@@ -62,6 +62,18 @@
             this.panel1.Size = new System.Drawing.Size(916, 457);
             this.panel1.TabIndex = 25;
             // 
+            // label5
+            // 
+            this.label5.AutoSize = true;
+            this.label5.BackColor = System.Drawing.Color.Transparent;
+            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label5.ForeColor = System.Drawing.Color.Blue;
+            this.label5.Location = new System.Drawing.Point(1026, 28);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(50, 20);
+            this.label5.TabIndex = 24;
+            this.label5.Text = "Años";
+            // 
             // btnTercerAño
             // 
             this.btnTercerAño.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
@@ -76,6 +88,7 @@
             this.btnTercerAño.TabIndex = 8;
             this.btnTercerAño.Text = "Tercer Año";
             this.btnTercerAño.UseVisualStyleBackColor = false;
+            this.btnTercerAño.Click += new System.EventHandler(this.btnTercerAño_Click);
             // 
             // btnSegundoAño
             // 
@@ -91,6 +104,7 @@
             this.btnSegundoAño.TabIndex = 7;
             this.btnSegundoAño.Text = "Segundo Año";
             this.btnSegundoAño.UseVisualStyleBackColor = false;
+            this.btnSegundoAño.Click += new System.EventHandler(this.btnSegundoAño_Click);
             // 
             // btnPrimerAño
             // 
@@ -107,18 +121,6 @@
             this.btnPrimerAño.Text = "Primer Año";
             this.btnPrimerAño.UseVisualStyleBackColor = false;
             this.btnPrimerAño.Click += new System.EventHandler(this.btnPrimerAño_Click);
-            // 
-            // label5
-            // 
-            this.label5.AutoSize = true;
-            this.label5.BackColor = System.Drawing.Color.Transparent;
-            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.ForeColor = System.Drawing.Color.Blue;
-            this.label5.Location = new System.Drawing.Point(1026, 28);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(50, 20);
-            this.label5.TabIndex = 24;
-            this.label5.Text = "Años";
             // 
             // btnPerfil
             // 
@@ -167,6 +169,7 @@
             this.Controls.Add(this.btnNotas);
             this.Name = "frmAños";
             this.Text = "frmAños";
+            this.Load += new System.EventHandler(this.frmAños_Load);
             this.panel1.ResumeLayout(false);
             this.ResumeLayout(false);
             this.PerformLayout();

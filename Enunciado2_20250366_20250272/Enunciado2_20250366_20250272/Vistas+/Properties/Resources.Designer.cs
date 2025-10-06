@@ -83,6 +83,16 @@ namespace Vistas_.Properties {
         /// <summary>
         ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap bicho2 {
+            get {
+                object obj = ResourceManager.GetObject("bicho2", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Captura_de_pantalla_2025_10_01_195740 {
             get {
                 object obj = ResourceManager.GetObject("Captura de pantalla 2025-10-01 195740", resourceCulture);
@@ -323,9 +333,29 @@ namespace Vistas_.Properties {
         /// <summary>
         ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap maxresdefault__1_ {
+            get {
+                object obj = ResourceManager.GetObject("maxresdefault (1)", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Rectangle_28 {
             get {
                 object obj = ResourceManager.GetObject("Rectangle 28", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap sinImagen {
+            get {
+                object obj = ResourceManager.GetObject("sinImagen", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

@@ -31,6 +31,21 @@ namespace Vistas_.Formularios
             txtNombre.Text = Session.NombreEstudiante;
             txtCarnet.Text = Session.CarnetEstudiante.ToString();
             txtSeccion.Text = Session.Seccion;
+
+            switch (Session.CarnetEstudiante)
+            {
+                case 20250000:
+                    //pictureBox1.Image = Properties.Resources.Bicho1;
+                    break;
+
+                case 20250001:
+                    pictureBox1.Image = Properties.Resources.bicho2;
+                    break;
+
+                default:
+                    pictureBox1.Image = Properties.Resources.sinImagen;
+                    break;
+            }
         }
 
         private void btnPerfil_Click(object sender, EventArgs e)
